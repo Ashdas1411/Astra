@@ -1,0 +1,21 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+
+# Data
+data/documents/
+
+# ChromaDB persistent storage
+chroma_data/
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
